@@ -1,0 +1,20 @@
+name: Package WAV loops
+on:
+  push:
+    tags: ['loops-v1.0.0']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: |
+          python3 .github/wav.py
+          git diff --exit-code -- catalog.json
+          for f in CarlCox.zip MarcSpoon.zip; do unzip -tq "$f"; done
+          gh release create "$GITHUB_REF_NAME" CarlCox.zip MarcSpoon.zip --verify-tag --title 'Crawfish WAV Loops' --notes '52 WAV files per pack. Matching L/R pairs are combined as stereo. Unpaired channels remain mono.'
+        env:
+          GH_TOKEN: ${{ github.token }}
