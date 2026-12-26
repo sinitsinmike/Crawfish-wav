@@ -34,5 +34,5 @@ for name in ['CarlCox','MarcSpoon']:
             count+=1
     assert count==52
     print(name,count)
-    items.append(dict(name=name,folder=name,icon='wav',entry=first,asset='loops-v1.0.0/'+out.name,size=out.stat().st_size,sha256=hashlib.sha256(out.read_bytes()).hexdigest()))
+    items.append(dict(name=name,folder=name,icon='wav',entry=first,asset='loops-v1.0.1/'+out.name,size=out.stat().st_size,sha256=hashlib.sha256(out.read_bytes()).hexdigest()))
 Path('catalog.json').write_text(json.dumps(items,indent=2)+'\n')

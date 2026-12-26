@@ -4,7 +4,7 @@
     "folder": "CarlCox",
     "icon": "wav",
     "entry": "COX001_DRUMLOOP_140_X_SC4.wav",
-    "asset": "loops-v1.0.0/CarlCox.zip",
+    "asset": "loops-v1.0.1/CarlCox.zip",
     "size": 39330428,
     "sha256": "71c22aea62999a874da4ca9db9cc634b18681d0c4d87afe8a60a7a944e73fa35"
   },
@@ -13,7 +13,7 @@
     "folder": "MarcSpoon",
     "icon": "wav",
     "entry": "SPOON001_CLAPBREAK_128_X_SC4.wav",
-    "asset": "loops-v1.0.0/MarcSpoon.zip",
+    "asset": "loops-v1.0.1/MarcSpoon.zip",
     "size": 39416126,
     "sha256": "59aa893095cc427bd713cc2f0c4382c1de9f702eeae5c3bd327649abcfa4b53d"
   }

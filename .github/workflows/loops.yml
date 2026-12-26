@@ -1,7 +1,7 @@
 name: Package WAV loops
 on:
   push:
-    tags: ['loops-v1.0.0']
+    tags: ['loops-v1.0.1']
 permissions:
   contents: write
 jobs:
